@@ -49,7 +49,7 @@ Our research, distillation pipelines, and derivative models build exclusively up
 
 ## Roadmap
 
-- [x] Organization identity & open-source architecture (`Orbispec`)
+- [ ] Organization identity & open-source architecture (`Orbispec`)
 - [ ] Modular CLI engine with custom `logic` & `flows`
 - [ ] **`Orbispec-0.1-3B-Proto`** — First local prototype (`.safetensors` + `.gguf`)
 - [ ] Mechanistic interpretability lab (`lab/`) & weight-inspection tools
