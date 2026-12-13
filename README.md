@@ -1,13 +1,10 @@
 <div align="center">
 
-<!-- Se quiser exibir sua logo aqui depois, suba o arquivo logo.png neste repositório e descomente a linha abaixo -->
-<!-- <img src="./logo.png" alt="Orbispec Logo" width="120" /> -->
-
-# Orbispec
+# Orbispec Spectral Intelligence
 
 **Transparent AI • Open Weights • CLI-First**
 
-[![GitHub](https://img.shields.io/badge/GitHub-orbispec-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orbispec)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Orbispec-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)](https://huggingface.co/Orbispec)
 [![License](https://img.shields.io/badge/License-Apache_2.0-38BDF8?style=for-the-badge)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Focus](https://img.shields.io/badge/Focus-Glass--Box_AI-8B5CF6?style=for-the-badge)]()
 
@@ -23,41 +20,15 @@ Just as spectroscopy breaks light into its spectrum to reveal what a star is mad
 
 ---
 
-## Core Principles
+## Model Lineup
 
-- **100% Open & Permissive:** Models, datasets, training recipes, and tooling built strictly on **Apache 2.0** foundations.
-- **Glass-Box Transparency:** Active research into mechanistic interpretability, layer inspection, weight diffing, and activation steering.
-- **Dual-Engine Architecture:**
-  - **`llama.cpp` (`.gguf`)** for ultra-fast, low-footprint daily execution in the terminal.
-  - **`PyTorch` (`.safetensors`)** for deep inspection, reverse engineering, and distillation.
-- **CLI-First Design:** Purpose-built for developers, local workflows, pipes, and deterministic logic/flows.
+- **[Orbispec-Pulse](https://huggingface.co/Orbispec/Orbispec-Pulse):** Fast local CLI model optimized for low-latency terminal workflows and rapid iteration.
+- **[Orbispec-Vector](https://huggingface.co/Orbispec/Orbispec-Vector):** Balanced v1.0 daily driver for coding, instruction following, and structured reasoning.
+- **[Orbispec-Probe](https://huggingface.co/Orbispec/Orbispec-Probe):** Research and inspection model for layer analysis, weight diffing, and mechanistic interpretability.
 
 ---
 
-## Open Ecosystem Foundations
+## Dual-Engine Architecture
 
-Our research, distillation pipelines, and derivative models build exclusively upon transparent, Apache 2.0 licensed model families:
-
-| Family | Role in Orbispec |
-| :--- | :--- |
-| **SmolLM3** | Rapid local prototyping & compact CLI baselines |
-| **OLMo 3** | Open-data reference, interpretability & training analysis |
-| **LLM360 K2** | Transparent teacher workflows & architecture study |
-| **Gemma 4** | High-efficiency edge & distillation foundation |
-
----
-
-## Roadmap
-
-- [x] Organization identity & open-source architecture (`Orbispec`)
-- [ ] Modular CLI engine with custom `logic` & `flows`
-- [ ] **`Orbispec-0.1-3B-Proto`** — First local prototype (`.safetensors` + `.gguf`)
-- [ ] Mechanistic interpretability lab (`lab/`) & weight-inspection tools
-- [ ] **`Orbispec-1.0`** — Distilled, benchmarked local model targeting high speed-to-intelligence efficiency
-
----
-
-## Connect & Contribute
-
-- **Source Code, CLI & Lab:** [github.com/orbispec](https://github.com/orbispec)
-- **Models & Datasets:** [huggingface.co/orbispec](https://huggingface.co/orbispec)
+- **`llama.cpp` (`.gguf`):** Ultra-fast, low-footprint daily execution in the terminal.
+- **`PyTorch` (`.safetensors`):** Deep inspection, reverse engineering, and knowledge distillation.
